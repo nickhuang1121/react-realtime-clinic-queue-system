@@ -1,0 +1,162 @@
+.app-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.panel {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+}
+
+.panel-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.number-input {
+  width: 100%;
+  max-width: 240px;
+  padding: 8px 12px;
+  margin: 12px 0;
+  box-sizing: border-box;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin: 12px 0 20px;
+}
+
+
+.logs-list {
+  padding-left: 20px;
+}
+
+.status-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+}
+
+.status-label {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.status-message {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.status-idle {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.status-waiting {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.status-active {
+  background: #ecfdf5;
+  border-color: #86efac;
+}
+
+.status-missed-watch {
+  background: #fff7ed;
+  border-color: #fdba74;
+}
+
+.status-missed {
+  background: #fef2f2;
+  border-color: #fca5a5;
+}
+
+.status-active .status-message {
+  color: #15803d;
+}
+
+.status-waiting .status-message {
+  color: #1d4ed8;
+}
+
+.status-missed-watch .status-message {
+  color: #c2410c;
+}
+
+.status-missed .status-message {
+  color: #b91c1c;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+button:disabled:hover {
+  background: #94a3b8;
+}
+
+.action-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.action-hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #64748b;
+}
+
+.notice-editor {
+  margin-top: 20px;
+}
+
+.notice-input {
+  width: 100%;
+  min-height: 88px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  resize: vertical;
+  font: inherit;
+}
+
+.notice-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.notice-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+}
+
+.notice-title {
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.notice-text {
+  margin: 0;
+  white-space: pre-wrap;
+}
